@@ -28,3 +28,7 @@ Vervolgens voegen we er een laag glazuur aan toe. Deze laag verbetert het uiterl
 Als laatste voegen we decoratie toe aan onze taart. Deze decoratie zorgt voor de beste ervaring voor de gebruiker: een écht stuk taart. Deze decoratie kunnen we zien als de JavaScript.  
 
 Zonder de laag glazuur en de decoraties kan de taart nog steeds gegeten worden, maar deze toevoeging zorgen ervoor dat de gebruikerservaring verbetert wordt. Dit is progressive enchancement.
+
+
+## Live Link
+[Hier :)](https://bvictorb.github.io/progressive-enhancement/)
