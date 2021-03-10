@@ -16,7 +16,7 @@ Hierdoor wordt, volgens [Aarron Walter](https://www.nngroup.com/articles/theory-
 
 
 ## Progressive Enhancement als metafoor
-![progressive_enhancement_cake](https://user-images.githubusercontent.com/57795294/110634579-668ef380-81aa-11eb-88ae-013de731b2e4.png)
+![progressive_enhancement_cake](https://user-images.githubusercontent.com/57795294/110634697-8aead000-81aa-11eb-96e5-23830ad017a5.png)
 
 </br> 
 
