@@ -7,10 +7,3 @@ Custom fonts are fonts that you can create yourself. By doing so, you could turn
 </br>
 
 ### ❌ Cons
-
-
-</br>
-
-## Turn off color & turn on color blindness
-### 
-
